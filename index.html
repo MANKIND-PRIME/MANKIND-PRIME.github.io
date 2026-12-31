@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Powerlab: USB-C Breadboard Power Supply &amp; Monitor</title>
+<meta name="description" content="Power your breadboard over USB-C, catch brownouts and log to SD. For Arduino, ESP32 and Pico makers. Prelaunch: reserve a VIP spot for $0.99.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Powerlab">
+<meta property="og:title" content="Powerlab: USB-C Breadboard Power Supply &amp; Monitor">
+<meta property="og:description" content="Power your breadboard over USB-C, catch brownouts and log to SD. For Arduino, ESP32 and Pico makers. Prelaunch: reserve a VIP spot for $0.99.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231746d1'/%3E%3Cpath d='M5 11h8l3 12h3l3-12h5' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Powerlab: USB-C Breadboard Power Supply & Monitor","description":"Power your breadboard over USB-C, catch brownouts and log to SD. For Arduino, ESP32 and Pico makers. Prelaunch: reserve a VIP spot for $0.99.","inLanguage":"en","about":{"@type":"Thing","name":"Powerlab","description":"A compact breadboard power supply and monitor in prelaunch."}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--fg:#14202b;--mute:#566573;--line:#dde3e8;--acc:#1746d1;--bad:#c22f2f;--on:#fff;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f161d;--fg:#e8eef3;--mute:#9babb9;--line:#283440;--acc:#86a6ff;--bad:#ff7b72;--on:#0f161d}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f161d;--fg:#e8eef3;--mute:#9babb9;--line:#283440;--acc:#86a6ff;--bad:#ff7b72;--on:#0f161d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Space Grotesk",system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:24px}
+section{padding:48px 0;border-top:1px solid var(--line)}
+header{padding:48px 0}
+h1{font-size:clamp(2.2rem,8vw,3.6rem);line-height:1.05;margin:16px 0;letter-spacing:-.02em}
+h2{font-size:1.5rem;line-height:1.2;margin:0 0 16px}
+p{color:var(--mute);margin:0 0 16px}
+a{color:var(--acc)}
+.btn{display:block;text-align:center;background:var(--acc);color:var(--on);padding:20px;border-radius:8px;font-size:1.3rem;font-weight:700;text-decoration:none;margin:24px 0 12px}
+a:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+svg{width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+svg text{fill:var(--mute);font-size:15px}
+.trace{fill:none;stroke:var(--acc);stroke-width:3;stroke-dasharray:100;animation:draw 6s linear infinite}
+.after{opacity:0;animation:show 6s linear infinite}
+.led{fill:var(--acc);animation:led 6s linear infinite}
+svg .after text,svg text.after{fill:var(--bad)}
+@keyframes draw{0%{stroke-dashoffset:100}80%,100%{stroke-dashoffset:0}}
+@keyframes show{0%,42%{opacity:0}45%,95%{opacity:1}100%{opacity:0}}
+@keyframes led{0%,42%,60%,100%{opacity:1}43%,59%{opacity:.1}}
+@media(prefers-reduced-motion:reduce){.trace,.led{animation:none;stroke-dasharray:none}.after{animation:none;opacity:1}}
+dl{margin:0}dt{font-weight:700;margin-top:16px}dd{margin:0;color:var(--mute)}
+li{margin-bottom:6px}
+.sc{display:none}.sc.on{display:block}
+.flow{fill:none;stroke:var(--acc);stroke-width:4;stroke-dasharray:8 8;animation:flow .6s linear infinite}
+.w{fill:none;stroke:var(--fg);stroke-width:2}
+.plug{animation:plug 5s infinite}.lit{animation:lit 5s infinite}.on5{animation:lit 5s infinite}
+.arm{transform-origin:110px 80px;animation:arm 6s infinite}
+svg text.big{font-size:28px;font-weight:700;fill:var(--fg)}
+.a{animation:sw 4s steps(1) infinite}.b{opacity:0;animation:sw 4s steps(1) -2s infinite}
+@keyframes flow{to{stroke-dashoffset:-16}}
+@keyframes plug{0%{transform:translateX(-45px)}30%,100%{transform:none}}
+@keyframes lit{0%,32%{opacity:.1}40%,100%{opacity:1}}
+@keyframes arm{0%,35%{transform:rotate(0)}50%,80%{transform:rotate(120deg)}}
+@keyframes sw{0%{opacity:1}50%{opacity:0}}
+.enc{display:flex;gap:20px;align-items:center;margin-top:20px}
+#knob{width:88px;height:88px;flex:none;border-radius:50%;border:6px dotted var(--mute);background:none;cursor:pointer;transition:transform .3s;position:relative}
+#knob::after{content:"";position:absolute;top:6px;left:50%;width:6px;height:22px;margin-left:-3px;background:var(--acc)}
+.enc div button{font:inherit;background:none;color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px 12px;margin:0 6px 6px 0;cursor:pointer}
+.enc button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+button:focus-visible{outline:3px solid var(--acc)}
+@media(prefers-reduced-motion:reduce){svg *{animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<strong>Powerlab</strong>
+<h1>Turn any breadboard into a smart prototyping station</h1>
+<p>Powerlab is a USB-C breadboard power supply with monitoring and SD card logging, right next to your circuit.</p>
+<a class="btn" href="https://mordecaimain.gumroad.com/l/sydsru">Reserve VIP spot for $0.99</a>
+</header>
+
+<section>
+<h2>Catch brownouts before you blame your firmware</h2>
+<p>A short voltage dip can reset your board and look like a firmware bug. Turn the knob to see how Powerlab helps.</p>
+<div class="sc on"><h3>USB-C portable power</h3><p>Plug in a USB-C power source and power your breadboard from its 5 V or 3.3 V rail.</p>
+<svg viewBox="0 0 600 220" role="img" aria-label="A USB-C cable plugs into Powerlab, which lights an LED on a breadboard">
+<g class="plug"><path class="w" d="M0 110H75"/><rect x="75" y="98" width="45" height="24" rx="10" fill="var(--fg)"/></g>
+<rect class="w" x="122" y="65" width="130" height="90" rx="8"/><text x="148" y="115">Powerlab</text>
+<g class="on5"><path class="flow" d="M252 90H420V110"/><text x="285" y="78">5 V rail</text></g>
+<rect class="w" x="380" y="65" width="190" height="90" rx="8"/><circle class="lit" cx="420" cy="125" r="16" fill="var(--bad)"/><text x="450" y="130">LED on</text>
+<text x="380" y="180">Breadboard</text></svg></div>
+<div class="sc"><h3>Brownout catcher</h3><p>A moving servo can pull the rail down. Powerlab flags the dip and logs it to the SD card.</p>
+<svg viewBox="0 0 600 260" role="img" aria-label="A servo moves, the voltage dips, and Powerlab flags and logs the brownout">
+<rect class="w" x="60" y="55" width="100" height="70" rx="6"/><path class="arm" d="M110 80H165" stroke="var(--fg)" stroke-width="10" stroke-linecap="round" fill="none"/><circle cx="110" cy="80" r="10" fill="var(--acc)"/><text x="85" y="150">Servo</text>
+<path class="trace" pathLength="100" d="M220 80H360L372 165L395 170L410 80H580"/><text x="220" y="55">5 V rail</text>
+<g class="after"><circle class="w" cx="385" cy="170" r="14"/><text x="410" y="178">Brownout caught</text><text x="220" y="230">Saved to SD card</text></g></svg></div>
+<div class="sc"><h3>Power rail scope</h3><p>Put Powerlab between two headers to see volts and amps, using an automotive-grade power monitor.</p>
+<svg viewBox="0 0 600 240" role="img" aria-label="Current flows from one circuit through two Powerlab headers to another while volts and amps are shown">
+<rect class="w" x="10" y="120" width="120" height="70" rx="6"/><text x="35" y="160">Source</text>
+<rect class="w" x="470" y="120" width="120" height="70" rx="6"/><text x="500" y="160">Circuit</text>
+<rect class="w" x="190" y="30" width="220" height="180" rx="8"/>
+<path class="flow" d="M130 155H470"/>
+<rect x="180" y="138" width="20" height="34" fill="var(--fg)"/><rect x="400" y="138" width="20" height="34" fill="var(--fg)"/>
+<g class="a"><text class="big" x="220" y="80">4.98 V</text><text class="big" x="220" y="120">0.12 A</text></g>
+<g class="b"><text class="big" x="220" y="80">4.91 V</text><text class="big" x="220" y="120">0.46 A</text></g>
+<text x="220" y="195">Logging to SD</text><text x="190" y="232">Example readings</text></svg></div>
+<div class="enc"><button id="knob" aria-label="Next feature"></button><div>
+<button class="t" aria-pressed="true">USB-C power</button><button class="t" aria-pressed="false">Brownout catcher</button><button class="t" aria-pressed="false">Rail scope</button></div></div>
+</section>
+
+<section>
+<h2>Breadboard power and monitoring features</h2>
+<dl>
+<dt>USB-C programmable supply</dt><dd>Set the supply for your circuit, with less bench clutter.</dd>
+<dt>Power rail scope</dt><dd>See how rail voltage behaves over time.</dd>
+<dt>Brownout catcher</dt><dd>Flags sudden voltage dips that can explain random resets.</dd>
+<dt>3.3 V and 5 V logic rails</dt><dd>Mix sensors and boards easily.</dd>
+<dt>SD card logging</dt><dd>Review faults after long test runs.</dd>
+</dl>
+<p style="margin-top:24px">Made for students, college labs, Arduino, ESP32 and Pico makers, hardware startups and repair hobbyists.</p>
+</section>
+
+<section>
+<h2>VIP backers get</h2>
+<ul>
+<li>Priority access at launch</li>
+<li>Votes on which features are built first</li>
+<li>A private Discord with creator updates</li>
+<li>Priority shipping</li>
+<li>A free accessory of your choice</li>
+</ul>
+<a class="btn" href="https://mordecaimain.gumroad.com/l/sydsru">Reserve VIP spot for $0.99</a>
+<p>Powerlab is still in prelaunch. Specifications, price and launch date are coming soon.</p>
+<p style="text-align:center"><a href="https://tally.so/r/YjdeZ6">Or join the free email list</a></p>
+</section>
+</main>
+<script>
+const sc=document.querySelectorAll('.sc'),t=document.querySelectorAll('.t'),k=document.getElementById('knob');let n=0,last=0;
+function go(x){n=x;const i=((n%3)+3)%3;sc.forEach((e,j)=>e.classList.toggle('on',i==j));t.forEach((e,j)=>e.setAttribute('aria-pressed',i==j));k.style.transform='rotate('+n*120+'deg)'}
+k.onclick=()=>go(n+1);
+k.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d)go(n+d)};
+k.addEventListener('wheel',e=>{e.preventDefault();if(Date.now()-last>300){last=Date.now();go(n+Math.sign(e.deltaY))}},{passive:false});
+t.forEach((b,i)=>b.onclick=()=>go(i));
+</script>
+</body>
+</html>
